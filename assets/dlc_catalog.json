@@ -1,0 +1,368 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-12T09:51:13+00:00",
+  "game_version": "4.6.2",
+  "source": "Steam Store metadata and curated Chinese names. Original Chinese descriptions by the STL project.",
+  "items": {
+    "1045980": {
+      "steam_id": "1045980",
+      "name_en": "Ancient Relics Story Pack",
+      "name_zh": "远古遗物故事包",
+      "category": "story_pack",
+      "short_description": "派科学家主持考古发掘，寻找失落文明留下的遗物。",
+      "details": "一处遗址往往要分几次才能挖完。随着调查推进，你会逐步了解当地发生过什么。有些发现还能为帝国带来可用的遗物。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1045980/header.jpg?t=1732009385",
+      "release_date": "2019 年 6 月 4 日"
+    },
+    "1140000": {
+      "steam_id": "1140000",
+      "name_en": "Lithoids Species Pack",
+      "name_zh": "岩石类物种包",
+      "category": "species_pack",
+      "short_description": "岩石生命以矿物为食，能在多种环境中定居。",
+      "details": "开局时，矿场既要供养人口，又要为建设提供原料。扩张前先看矿物结余，再决定下一艘殖民船该去哪里。包内也有岩石风格的肖像和舰船。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140000/header.jpg?t=1716897320",
+      "release_date": "2019 年 10 月 24 日"
+    },
+    "1140001": {
+      "steam_id": "1140001",
+      "name_en": "Federations",
+      "name_zh": "联邦",
+      "category": "expansion",
+      "short_description": "和邻国组建不同类型的联邦，在星海共同体争取选票。",
+      "details": "想和伙伴做生意，可以考虑贸易联盟。更看重共同防务，则可以选择军事联盟。联邦内部的凝聚力会影响成员能获得的收益。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1140001/header.jpg?t=1732009479",
+      "release_date": "2020 年 3 月 17 日"
+    },
+    "1341520": {
+      "steam_id": "1341520",
+      "name_en": "Necroids Species Pack",
+      "name_zh": "死灵类物种包",
+      "category": "species_pack",
+      "short_description": "用「噬尸」起源设计一个靠转化其他物种延续的文明。",
+      "details": "其他物种的人口既承担日常生产，也可能成为主体物种的新成员。创建帝国时，还能选用以死亡为主题的民政、物种肖像和舰船外观。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1341520/header.jpg?t=1732009412",
+      "release_date": "2020 年 10 月 29 日"
+    },
+    "1522090": {
+      "steam_id": "1522090",
+      "name_en": "Nemesis",
+      "name_zh": "复仇女神",
+      "category": "expansion",
+      "short_description": "争取成为星海监管人，或把自己的帝国发展成全银河的危机。",
+      "details": "面对共同威胁时，你可以向其他帝国争取紧急授权。如果选择主动挑起危机，就要准备面对其他文明的联合抵抗。谍报行动也提供了干预对手的手段。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1522090/header.jpg?t=1732009352",
+      "release_date": "2021 年 4 月 15 日"
+    },
+    "1749080": {
+      "steam_id": "1749080",
+      "name_en": "Aquatics Species Pack",
+      "name_zh": "水生类物种包",
+      "category": "species_pack",
+      "short_description": "设计适应海洋的物种，也可以让一条巨龙守在母星系。",
+      "details": "水生特性会影响你挑选殖民地的标准。选择「与龙共舞」起源后，如何与母星附近的巨龙相处，便成了这个文明开局时的难题。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1749080/header.jpg?t=1716896973",
+      "release_date": "2021 年 11 月 22 日"
+    },
+    "1889490": {
+      "steam_id": "1889490",
+      "name_en": "Overlord",
+      "name_zh": "霸主",
+      "category": "expansion",
+      "short_description": "与附庸商定分工，让不同帝国分别负责科研、资源或防务。",
+      "details": "先看版图上最缺什么，再决定支持哪类附庸。远方边境需要增援时，还可以沿途修建超空间中继器，缩短舰队赶路的时间。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1889490/header.jpg?t=1716896938",
+      "release_date": "2022 年 5 月 12 日"
+    },
+    "2115770": {
+      "steam_id": "2115770",
+      "name_en": "Toxoids Species Pack",
+      "name_zh": "毒物类物种包",
+      "category": "species_pack",
+      "short_description": "以领袖寿命换取物种优势，或派骑士追寻毒神的下落。",
+      "details": "「强夺天工」适合想在开局就组合多种强化特性的玩家，代价是领袖更替得更快。「毒圣骑士」则围绕一场持续多年的搜寻展开。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2115770/header.jpg?t=1716896860",
+      "release_date": "2022 年 9 月 20 日"
+    },
+    "2277860": {
+      "steam_id": "2277860",
+      "name_en": "First Contact Story Pack",
+      "name_zh": "第一次接触故事包",
+      "category": "story_pack",
+      "short_description": "观察尚未掌握超光速航行的邻居，决定何时表明身份。",
+      "details": "你可以从轨道上了解一个文明，也能设法与它接触。部分起源把视角换到了被造访的一方，让你从外星来客改变母星命运的那一刻开始游戏。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2277860/header.jpg?t=1716896804",
+      "release_date": "2023 年 3 月 14 日"
+    },
+    "2380030": {
+      "steam_id": "2380030",
+      "name_en": "Galactic Paragons",
+      "name_zh": "银河典范",
+      "category": "expansion",
+      "short_description": "安排理事会席位，培养有专长的领袖，结识有独立故事的传奇人物。",
+      "details": "一位科学家是继续带队调查，还是进入理事会影响全国科研？培养领袖时，可以按未来的岗位来选择特质。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2380030/header.jpg?t=1716896696",
+      "release_date": "2023 年 5 月 9 日"
+    },
+    "2534090": {
+      "steam_id": "2534090",
+      "name_en": "Astral Planes",
+      "name_zh": "星界位面",
+      "category": "expansion",
+      "short_description": "让科研团队穿过星界裂隙，在异次元探险中选择下一步。",
+      "details": "裂隙中的故事会在关键节点分岔。即使再次遇到熟悉的场景，也可以换条路线，看看这一次能带回哪些技术或遗物。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2534090/header.jpg?t=1716896614",
+      "release_date": "2023 年 11 月 16 日"
+    },
+    "2840100": {
+      "steam_id": "2840100",
+      "name_en": "The Machine Age",
+      "name_zh": "机械时代",
+      "category": "expansion",
+      "short_description": "探索义体改造、合成人飞升和拥有独立个性的机器社会。",
+      "details": "可以从有机文明出发，逐步替换身体的部分机能，也可以直接扮演由机器个体组成的帝国。不同路线会改变人口的发展方式和社会组织。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2840100/header.jpg?t=1737536356",
+      "release_date": "2024 年 5 月 7 日"
+    },
+    "2863060": {
+      "steam_id": "2863060",
+      "name_en": "Cosmic Storms",
+      "name_zh": "宇宙风暴",
+      "category": "expansion",
+      "short_description": "追踪穿过星系的风暴，提前安排星球防护和舰队航线。",
+      "details": "不同风暴会改变沿途星系的环境。出征前先查天气，可能值得绕路或等一等。想主动研究这些现象，可以从「追风者」起源开始。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863060/header.jpg?t=1737536438",
+      "release_date": "2024 年 9 月 10 日"
+    },
+    "2863080": {
+      "steam_id": "2863080",
+      "name_en": "Grand Archive Story Pack",
+      "name_zh": "博物天枢",
+      "category": "story_pack",
+      "short_description": "建造大档案馆，收集奇特标本，捕获并研究太空生物。",
+      "details": "考察带回的藏品可以陈列，也可以出售。遇到感兴趣的太空生物时，尝试用重力陷阱捕获它，再研究如何培育同类。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863080/header.jpg?t=1765879522",
+      "release_date": "2024 年 10 月 29 日"
+    },
+    "2863180": {
+      "steam_id": "2863180",
+      "name_en": "Rick The Cube Species Portrait",
+      "name_zh": "瑞克方块肖像",
+      "category": "content_pack",
+      "short_description": "为自创物种选择会动的立方体肖像。",
+      "details": "在帝国创建界面找到 Rick the Cube，预览三种外观，看看哪一种最适合你的方块居民。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863180/header.jpg?t=1761224540",
+      "release_date": "2024 年 3 月 26 日"
+    },
+    "3283220": {
+      "steam_id": "3283220",
+      "name_en": "Infernals Species Pack",
+      "name_zh": "炼狱物种包",
+      "category": "species_pack",
+      "short_description": "让习惯高温的物种在炽热的星球上建立家园。",
+      "details": "「宇宙黎明」讲述一个在行星冷却后转入地下的古老物种如何重返地表。喜欢扮演危机的玩家还可以尝试让更多星球燃烧起来。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3283220/header.jpg?t=1768991204",
+      "release_date": "2025 年 11 月 25 日"
+    },
+    "3417840": {
+      "steam_id": "3417840",
+      "name_en": "BioGenesis",
+      "name_zh": "生物起源",
+      "category": "expansion",
+      "short_description": "把生物工程用于培育战舰、调整物种特征和改造行星生态。",
+      "details": "设计舰队时，可以考虑让活体舰船承担不同任务。经营殖民地时，同一套生物技术也能用来调整居民和环境之间的关系。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417840/header.jpg?t=1791964455",
+      "release_date": "2025 年 5 月 5 日"
+    },
+    "3417850": {
+      "steam_id": "3417850",
+      "name_en": "Shadows of the Shroud",
+      "name_zh": "帷幕之影",
+      "category": "expansion",
+      "short_description": "让灵能文明深入虚境，选择要与哪位恩主结盟。",
+      "details": "帝国的行为会影响它与虚境居民的关系。寻求力量时，除了眼前的好处，还要考虑这份约定会把整个文明带向何处。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417850/header.jpg?t=1793968723",
+      "release_date": "2025 年 9 月 22 日"
+    },
+    "3417860": {
+      "steam_id": "3417860",
+      "name_en": "Stargazer Species Portrait",
+      "name_zh": "观星者肖像",
+      "category": "content_pack",
+      "short_description": "给仰望星空的探索者选一幅观星者肖像。",
+      "details": "创建帝国时，在物种外观中找到 Stargazer。它有三种样貌，可以在预览里观察各自的造型和动画。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417860/header.jpg?t=1768991130",
+      "release_date": "2025 年 3 月 24 日"
+    },
+    "4241410": {
+      "steam_id": "4241410",
+      "name_en": "Vipra the Vapor Species Portrait",
+      "name_zh": "蒸汽维普拉肖像",
+      "category": "content_pack",
+      "short_description": "让物种以不断流动的烟雾形态现身。",
+      "details": "在物种创建界面选择 Vipra the Vapor，可在五种形态中挑选。预览动画时，可以看到雾气如何聚散成形。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241410/bd5f860724c3a4be1595564c22eb4cabec7c60da/header.jpg?t=1795442546",
+      "release_date": "2026 年 4 月 29 日"
+    },
+    "4241420": {
+      "steam_id": "4241420",
+      "name_en": "Nomads",
+      "name_zh": "游牧者",
+      "category": "expansion",
+      "short_description": "把人口和生产设施安置在方舟上，沿着航线经营游牧文明。",
+      "details": "每次启程前，先看看沿途有哪些定居帝国愿意提供契约。把常去的地方用驿站连起来，就能沿着熟悉的航线继续做生意。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241420/15fab4e49617d31e714a8b2e132f638668ca8d6a/header.jpg?t=1795442566",
+      "release_date": "2026 年 6 月 15 日"
+    },
+    "4241440": {
+      "steam_id": "4241440",
+      "name_en": "Willpower",
+      "name_zh": "意志",
+      "category": "expansion",
+      "short_description": "培育帝国的共同信念，观察它如何影响邻国和本国殖民地。",
+      "details": "同一套主张可能在境外赢得拥护，也可能在边远殖民地引发反对。向外传播理念时，还要留意国内的分歧是否正在演变成叛乱。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241440/fb25001895de76e36e82311eda81104b10e2c507/header.jpg?t=1795442236",
+      "release_date": "2026 年 11 月 23 日"
+    },
+    "447680": {
+      "steam_id": "447680",
+      "name_en": "Symbols of Domination",
+      "name_zh": "统治象征",
+      "category": "content_pack",
+      "short_description": "为帝国旗帜挑选额外的徽记。",
+      "details": "设计国旗时，可以先选一个醒目的图案，再搭配主色和底色，让自己的领地在星图上更容易辨认。",
+      "header_image": "",
+      "release_date": ""
+    },
+    "447681": {
+      "steam_id": "447681",
+      "name_en": "Paradox Account Sign-up Bonus",
+      "name_zh": "Paradox 账号注册奖励",
+      "category": "content_pack",
+      "short_description": "为已领取 Paradox 账号奖励的玩家提供额外肖像。",
+      "details": "这项奖励体现在创建帝国时的物种外观选项里。是否已领取，请查看自己的 Paradox 账号记录。",
+      "header_image": "",
+      "release_date": ""
+    },
+    "447683": {
+      "steam_id": "447683",
+      "name_en": "Arachnoid Portrait Pack",
+      "name_zh": "蛛形类肖像包",
+      "category": "content_pack",
+      "short_description": "用蛛形生物的外观设计新物种。",
+      "details": "除了居民的长相，你还可以为舰队选择配套造型，让帝国的飞船也带有蛛形特征。",
+      "header_image": "",
+      "release_date": ""
+    },
+    "462720": {
+      "steam_id": "462720",
+      "name_en": "Creatures of the Void Portrait Pack",
+      "name_zh": "虚空生物肖像包",
+      "category": "content_pack",
+      "short_description": "用虚空生物主题的肖像设计外星居民。",
+      "details": "这组外观中既有长着尖刺的生物，也有身上寄生着真菌的哺乳动物。适合给陌生星系里的文明设计一张与众不同的面孔。",
+      "header_image": "",
+      "release_date": ""
+    },
+    "498870": {
+      "steam_id": "498870",
+      "name_en": "Plantoids Species Pack",
+      "name_zh": "植物类物种包",
+      "category": "species_pack",
+      "short_description": "创建植物文明，为它搭配生长特性、城市景观和舰船。",
+      "details": "设计物种时，可以围绕光照和人口繁衍挑选特性。喜欢改造星球的玩家，还能尝试把殖民地培育成盖亚世界。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498870/header.jpg?t=1716897983",
+      "release_date": "2016 年 8 月 4 日"
+    },
+    "518910": {
+      "steam_id": "518910",
+      "name_en": "Leviathans Story Pack",
+      "name_zh": "利维坦故事包",
+      "category": "story_pack",
+      "short_description": "在深空遭遇巨兽，拜访独立空间站，卷入古老帝国之间的战争。",
+      "details": "有的星系值得等舰队壮大后再去，有的则适合先派人做生意。若两个失落帝国重燃战火，你还得决定是否选边站。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518910/header.jpg?t=1732009813",
+      "release_date": "2016 年 10 月 20 日"
+    },
+    "553280": {
+      "steam_id": "553280",
+      "name_en": "Utopia",
+      "name_zh": "乌托邦",
+      "category": "expansion",
+      "short_description": "修建环形世界和戴森球，为文明选择一条飞升路线。",
+      "details": "边境被邻国堵住时，可以在现有疆域内建造栖息站，给人口腾出空间。长远来看，还可以决定让物种走向基因改造、合成转化或灵能觉醒。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553280/header.jpg?t=1778515980",
+      "release_date": "2017 年 4 月 6 日"
+    },
+    "554350": {
+      "steam_id": "554350",
+      "name_en": "Horizon Signal",
+      "name_zh": "地平线信号",
+      "category": "content_pack",
+      "short_description": "追查一段来自黑洞方向的奇怪信号。",
+      "details": "这段故事从一次异常通讯开始。调查越深入，你对信号来源的判断就越可能改变。第一次遇到时，建议先读完每份报告再做决定。",
+      "header_image": "",
+      "release_date": ""
+    },
+    "633310": {
+      "steam_id": "633310",
+      "name_en": "Anniversary Portraits",
+      "name_zh": "周年纪念肖像",
+      "category": "content_pack",
+      "short_description": "在创建帝国时选用周年纪念外观。",
+      "details": "三种纪念肖像分别以仙女龙、孔雀般的鸟类和幼虫为原型。可以先选定居民的长相，再为这个物种编写来历。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/633310/header.jpg?t=1716897433",
+      "release_date": "2017 年 5 月 9 日"
+    },
+    "642750": {
+      "steam_id": "642750",
+      "name_en": "Synthetic Dawn Story Pack",
+      "name_zh": "合成黎明故事包",
+      "category": "story_pack",
+      "short_description": "从第一天起就扮演统筹整个机器社会的人工智能。",
+      "details": "你可以为承担不同工作的机器选择相应外观。遇到有机文明后，如何对待它们，将体现这个机器帝国最初的设计目标。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/642750/header.jpg?t=1778515985",
+      "release_date": "2017 年 9 月 21 日"
+    },
+    "716670": {
+      "steam_id": "716670",
+      "name_en": "Apocalypse",
+      "name_zh": "天启",
+      "category": "expansion",
+      "short_description": "用泰坦带领舰队，以巨像威慑敌方星球。",
+      "details": "星系要道可以交给大型防御设施把守，让主力舰队腾出手来远征。边境附近的掠夺者也可能改变原有战局。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/716670/header.jpg?t=1732009886",
+      "release_date": "2018 年 2 月 22 日"
+    },
+    "756010": {
+      "steam_id": "756010",
+      "name_en": "Humanoids Species Pack",
+      "name_zh": "人形类物种包",
+      "category": "species_pack",
+      "short_description": "创建类人文明，尝试以克隆人士兵为核心的开局。",
+      "details": "偏爱经营的玩家可以围绕工匠或享乐文化设计社会。物种肖像和配套舰船也能单独挑选，方便塑造不同风格的类人帝国。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756010/header.jpg?t=1778515991",
+      "release_date": "2017 年 12 月 7 日"
+    },
+    "844810": {
+      "steam_id": "844810",
+      "name_en": "Distant Stars Story Pack",
+      "name_zh": "遥远群星故事包",
+      "category": "story_pack",
+      "short_description": "追踪古老星门的线索，寻找通往银河之外的航道。",
+      "details": "科研船在调查异常现象时，可能遇到独特的星系和生物。凑齐线索之后，还有一个决定留给你做。现在就开门，还是等舰队准备好？",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844810/header.jpg?t=1732009240",
+      "release_date": "2018 年 5 月 22 日"
+    },
+    "944290": {
+      "steam_id": "944290",
+      "name_en": "MegaCorp",
+      "name_zh": "巨型企业",
+      "category": "expansion",
+      "short_description": "以企业身份经营帝国，在贸易伙伴的星球开设分部。",
+      "details": "选址时可以比较各地的贸易价值，优先把资金投向繁荣的市场。回到本土，还能把一整颗行星建成连绵的都市。",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/944290/header.jpg?t=1732009439",
+      "release_date": "2018 年 12 月 6 日"
+    }
+  }
+}
